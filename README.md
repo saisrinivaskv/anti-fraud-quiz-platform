@@ -144,3 +144,4 @@ You can extend this by adding:
 - webcam / face monitoring integration
 - PostgreSQL or MySQL instead of SQLite
 - secure browser / desktop wrapper for stronger anti-cheat enforcement
+# anti-fraud-quiz-platform
