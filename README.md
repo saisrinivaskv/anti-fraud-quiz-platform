@@ -21,11 +21,11 @@ A complete Flask project using **HTML templates, CSS, JavaScript, and SQL** for 
   - auto-disqualify after repeated violations
   - auto-save selected answers
 
-## Important realism note
+## Important Realism Note
 
 This project can **detect and log many browser-level cheating signals**, but a normal web browser **cannot fully block screenshots or all OS/app switching** in a guaranteed way. For true lockdown behavior, a native app or dedicated secure exam browser is needed.
 
-## Tech stack
+## Tech Stack
 
 - Python + Flask
 - SQLite (SQL database, zero setup)
@@ -33,7 +33,22 @@ This project can **detect and log many browser-level cheating signals**, but a n
 - CSS
 - Vanilla JavaScript
 
-## Project structure
+## Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Student Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Quiz Page
+![Quiz](screenshots/quiz.png)
+
+### Leaderboard
+![Leaderboard](screenshots/leaderboard.png)
+
+
+## Project Structure
 
 ```text
 anti_fraud_quiz_engine/
@@ -64,7 +79,7 @@ anti_fraud_quiz_engine/
     └── error.html
 ```
 
-## Quick start
+## Quick Start
 
 ### 1. Open terminal in the project folder
 
@@ -100,13 +115,13 @@ python app.py
 http://127.0.0.1:5000
 ```
 
-## Default demo accounts
+## Default Demo Accounts
 
 - Admin: `admin` / `Admin@123`
 - Teacher: `teacher1` / `Teacher@123`
 - Student: `student1` / `Student@123`
 
-## Main flows
+## Main Flows
 
 ### Student
 
@@ -133,7 +148,7 @@ http://127.0.0.1:5000
 - approve or decline teacher applications
 - manage all teachers, students, and tests
 
-## Notes for improvement
+## Notes For Improvement
 
 You can extend this by adding:
 
